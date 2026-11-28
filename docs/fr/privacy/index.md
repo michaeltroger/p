@@ -27,6 +27,11 @@ Les mots de passe utilisés pour déverrouiller les PDF chiffrés sont traités 
 
 Puisque tout le traitement s’effectue localement sur votre appareil, **aucune donnée personnelle n’est collectée ni traitée** par le développeur au sens du RGPD de l’UE.
 
+## Pas de compte, pas de publicité, pas de suivi
+- **Aucun compte requis** : Vous pouvez utiliser PDFWallet sans vous inscrire ni vous connecter.
+- **Pas de publicité tierce** : L’application n’affiche aucune publicité provenant de régies publicitaires. Elle peut vous orienter vers ses propres fonctionnalités payantes facultatives.
+- **Pas de suivi ni d’analyse** : L’application ne contient aucun SDK d’analyse, de suivi ou de publicité et ne crée aucun profil utilisateur.
+
 ## Achats intégrés
 
 Notre application peut proposer des achats intégrés optionnels.

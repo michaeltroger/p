@@ -27,6 +27,11 @@ Le password utilizzate per sbloccare i PDF crittografati vengono gestite solo in
 
 Poiché tutto l’elaborazione avviene localmente sul tuo dispositivo, **nessun dato personale viene raccolto o trattato** dallo sviluppatore ai sensi del GDPR dell’UE.
 
+## Nessun account, nessuna pubblicità, nessun tracciamento
+- **Non è necessario un account**: Puoi usare PDFWallet senza registrarti né accedere.
+- **Nessuna pubblicità di terze parti**: L’app non mostra annunci di reti pubblicitarie. Può indicare le proprie funzionalità a pagamento facoltative.
+- **Nessun tracciamento né analisi**: L’app non contiene SDK di analisi, tracciamento o pubblicità e non crea profili utente.
+
 ## Acquisti In-App
 
 La nostra app può offrire acquisti in-app opzionali.

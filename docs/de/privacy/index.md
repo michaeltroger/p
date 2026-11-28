@@ -27,6 +27,11 @@ Passwörter zum Entsperren verschlüsselter PDFs werden ausschließlich im Arbei
 
 Da die gesamte Verarbeitung lokal auf deinem Gerät erfolgt, werden vom Entwickler **keine personenbezogenen Daten im Sinne der EU-DSGVO erhoben oder verarbeitet**.
 
+## Kein Konto, keine Werbung, kein Tracking
+- **Kein Konto erforderlich**: Du kannst PDFWallet ohne Registrierung oder Anmeldung nutzen.
+- **Keine Werbung Dritter**: Die App zeigt keine Werbung von Werbenetzwerken. Sie kann auf eigene optionale kostenpflichtige Funktionen hinweisen.
+- **Kein Tracking oder Analytics**: Die App enthält keine Analyse-, Tracking- oder Werbe-SDKs und erstellt keine Nutzerprofile.
+
 ## In-App-Käufe
 
 Unsere App kann optionale In-App-Käufe anbieten.

@@ -27,6 +27,11 @@ Las contraseñas utilizadas para desbloquear archivos PDF cifrados se gestionan 
 
 Dado que todo el procesamiento ocurre localmente en tu dispositivo, **no se recopilan ni procesan datos personales** por parte del desarrollador en el sentido del RGPD de la UE.
 
+## Sin cuenta, anuncios ni seguimiento
+- **No se necesita una cuenta**: Puedes usar PDFWallet sin registrarte ni iniciar sesión.
+- **Sin publicidad de terceros**: La aplicación no muestra anuncios de redes publicitarias. Puede dirigir a sus propias funciones de pago opcionales.
+- **Sin seguimiento ni analítica**: La aplicación no contiene SDK de analítica, seguimiento o publicidad ni crea perfiles de usuario.
+
 ## Compras dentro de la aplicación
 
 Nuestra aplicación puede ofrecer compras opcionales dentro de la aplicación.
