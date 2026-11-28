@@ -33,7 +33,7 @@
 
       {{ content }}
 
-{%- if privacy_locale %}{% assign footer_t = site.data.i18n[privacy_locale] %}{% endif %}
+{%- assign footer_t = site.data.i18n[privacy_locale] %}
       {% include footer.html imprint=footer_t.imprint privacy_policy=footer_t.privacy_policy item="p" class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray" %}
     </div>
   </body>
