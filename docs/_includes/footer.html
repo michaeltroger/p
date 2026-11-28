@@ -1,0 +1,20 @@
+{%- comment -%}
+  Shared site footer.
+  Parameters (all optional):
+    imprint, privacy_policy: localized link labels; without them multilingual fallback labels are shown
+    privacy_url: target of the privacy link (default: https://michaeltroger.com/privacy)
+    class: CSS classes for the <footer> element
+    item: element wrapping each footer entry (default: span)
+{%- endcomment -%}
+{%- assign footer_item = include.item | default: "span" -%}
+{%- assign footer_privacy_url = include.privacy_url | default: "https://michaeltroger.com/privacy" %}
+<footer{% if include.class %} class="{{ include.class }}"{% endif %}>
+  <{{ footer_item }}><a href="https://michaeltroger.com">© <span class="copyright-year">{{ "now" | date: "%Y" }}</span> Michael Troger</a></{{ footer_item }}>
+{%- if include.imprint %}
+  <{{ footer_item }}><a href="https://michaeltroger.com/imprint">{{ include.imprint }}</a> · <a href="{{ footer_privacy_url }}">{{ include.privacy_policy }}</a></{{ footer_item }}>
+{%- else %}
+  <{{ footer_item }}><a href="https://michaeltroger.com/imprint">Imprint / Impressum / Aviso legal / Mentions légales / Informazioni legali / Informações legais</a></{{ footer_item }}>
+  <{{ footer_item }}><a href="{{ footer_privacy_url }}">Privacy Policy / Datenschutzerklärung / Política de Privacidad / Politique de confidentialité / Informativa sulla Privacy / Política de Privacidade</a></{{ footer_item }}>
+{%- endif %}
+</footer>
+<script>document.querySelectorAll(".copyright-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
