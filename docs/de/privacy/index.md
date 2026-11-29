@@ -19,13 +19,27 @@ Kürnbergblick 1/2
 ## Datenverarbeitung
 
 PDFWallet arbeitet **ausschließlich auf deinem Gerät**.
-Alle Dokumente und zugehörigen Informationen bleiben lokal gespeichert und werden **niemals an uns oder an Dritte gesendet**.
-Wir haben **keinen Zugriff** auf deine Dateien, Passwörter oder Nutzungsdaten.
+Die App selbst sendet deine Dokumente und zugehörigen Informationen **niemals an uns oder an Dritte**. Sie hat keine eigene Sicherungs- oder Synchronisierungsfunktion (siehe [Backups und Geräteübertragung](#backups)).
+Wir haben **keinen Zugriff** auf deine Dateien oder Nutzungsdaten.
 
-PDFs, die du öffnest, werden nur im privaten Speicherbereich der App abgelegt und können jederzeit gelöscht werden – entweder innerhalb der App oder durch Deinstallation.
-Passwörter zum Entsperren verschlüsselter PDFs werden ausschließlich im Arbeitsspeicher verarbeitet und weder gespeichert noch übertragen.
+PDFs, die du öffnest, werden im privaten Speicherbereich der App abgelegt und können jederzeit gelöscht werden – entweder innerhalb der App oder durch Deinstallation.
+Kopien in Backups, die du erstellt hast, sind davon nicht betroffen; du kannst sie in den Einstellungen deines Geräts bzw. von iCloud verwalten.
+Passwortgeschützte PDFs werden nicht unterstützt und können nicht importiert werden.
 
-Da die gesamte Verarbeitung lokal auf deinem Gerät erfolgt, werden vom Entwickler **keine personenbezogenen Daten im Sinne der EU-DSGVO erhoben oder verarbeitet**.
+Wenn du das Entsperren der App aktivierst, wird die Prüfung (z. B. Face ID, Touch ID, Fingerabdruck oder Gerätecode) vollständig vom Betriebssystem deines Geräts durchgeführt.
+Die App erfährt nur, ob das Entsperren erfolgreich war, und erhält niemals biometrische Daten.
+
+Da die gesamte Verarbeitung deiner Dokumente lokal auf deinem Gerät erfolgt, erhalten wir **keine Dokumente, Inhalte oder Nutzungsdaten** von dir.
+Personenbezogene Daten verarbeiten wir nur in den unten beschriebenen Fällen: bei In-App-Käufen (Transaktionsinformationen von Google bzw. Apple) und wenn du uns per E-Mail kontaktierst.
+
+## Backups und Geräteübertragung {#backups}
+
+PDFWallet lädt deine Daten niemals hoch. Das Betriebssystem deines Geräts kann App-Daten jedoch im Rahmen seiner eigenen Backup-Funktionen kopieren. Diese werden von dir gesteuert und von Apple bzw. Google unter deinem Konto verarbeitet:
+
+- **iOS**: Dokumente und Einstellungen sind im iCloud-Backup (falls aktiviert) sowie in Backups über einen Computer (Finder/iTunes) enthalten. Du kannst PDFWallet in den iCloud-Backup-Einstellungen ausschließen.
+- **Android**: Dokumente und Einstellungen sind **nicht** in Google-Cloud-Backups enthalten. Wenn du Daten direkt auf ein neues Smartphone überträgst (per Kabel oder kabellos bei der Einrichtung), werden Dokumente und Einstellungen auf das neue Gerät kopiert.
+
+Weitere Informationen darüber, wie Apple iCloud-Backups verarbeitet, findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
 
 ## Kein Konto, keine Werbung, kein Tracking
 - **Kein Konto erforderlich**: Du kannst PDFWallet ohne Registrierung oder Anmeldung nutzen.
@@ -36,8 +50,24 @@ Da die gesamte Verarbeitung lokal auf deinem Gerät erfolgt, werden vom Entwickl
 
 Unsere App kann optionale In-App-Käufe anbieten.
 Alle Transaktionen werden sicher über **Google Play Billing** oder das **In-App-Kaufsystem von Apple** abgewickelt.
-Wir haben keinen Zugriff auf und erfassen oder speichern keine persönlichen Zahlungsinformationen wie Ihren Namen, Ihre Kreditkartennummer oder Ihre Rechnungsadresse.
-Google und Apple stellen uns lediglich anonymisierte Transaktionskennungen und Statusinformationen (z. B. Bestätigung eines Kaufs oder einer Rückerstattung) zur Verfügung, um die gekauften Inhalte bereitzustellen.
+Wir haben keinen Zugriff auf und erfassen oder speichern keine persönlichen Zahlungsinformationen wie deinen Namen, deine Kreditkartennummer oder deine Rechnungsadresse.
+Google und Apple stellen uns lediglich Transaktionskennungen und Statusinformationen (z. B. Bestätigung eines Kaufs oder einer Rückerstattung) zur Verfügung, um die gekauften Inhalte bereitzustellen
+(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Erfüllung des Kaufvertrags).
 
-Weitere Informationen darüber, wie Google Ihre Zahlungsdaten verarbeitet, finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
-Weitere Informationen darüber, wie Apple Ihre Zahlungsdaten verarbeitet, finden Sie in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
+Weitere Informationen darüber, wie Google deine Zahlungsdaten verarbeitet, findest du in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+Weitere Informationen darüber, wie Apple deine Zahlungsdaten verarbeitet, findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
+
+## Kontaktaufnahme
+
+Wenn du uns per E-Mail kontaktierst, verwenden wir deine E-Mail-Adresse und den Inhalt deiner Nachricht ausschließlich zur Beantwortung deiner Anfrage
+(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, wenn sich deine Anfrage auf einen Kauf bezieht, ansonsten Art. 6 Abs. 1 lit. f DSGVO – unser berechtigtes Interesse an der Beantwortung von Anfragen).
+Unsere E-Mails werden bei mailbox.org (Heinlein Hosting GmbH, Berlin, Deutschland) gehostet, die sie in unserem Auftrag als Auftragsverarbeiter verarbeitet; darüber hinaus geben wir sie nicht an Dritte weiter.
+Wir löschen sie, sobald deine Anfrage erledigt ist, es sei denn, gesetzliche Aufbewahrungspflichten (z. B. nach Steuer- oder Unternehmensrecht) oder die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erfordern eine längere Aufbewahrung.
+
+## Deine Rechte
+
+Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner personenbezogenen Daten sowie auf Datenübertragbarkeit (Art. 15–18 und 20 DSGVO).
+Einer Verarbeitung, die auf unserem berechtigten Interesse beruht, kannst du jederzeit widersprechen (Art. 21 DSGVO). Um diese Rechte auszuüben, schreib uns an die oben genannte E-Mail-Adresse.
+
+Außerdem hast du das Recht, dich bei einer Aufsichtsbehörde zu beschweren, insbesondere in dem EU-Mitgliedstaat deines gewöhnlichen Aufenthalts.
+Für uns zuständig ist die österreichische Datenschutzbehörde ([www.dsb.gv.at](https://www.dsb.gv.at)).
