@@ -30,7 +30,7 @@ Se você ativar o desbloqueio do aplicativo, a verificação (por exemplo, Face 
 O aplicativo apenas fica sabendo se o desbloqueio foi bem-sucedido e nunca recebe dados biométricos.
 
 Como os seus documentos são processados inteiramente de forma local no seu dispositivo, **não recebemos de você documentos, conteúdos nem dados de utilização**.
-Só tratamos dados pessoais nos casos descritos abaixo: em compras no aplicativo (informações de transação fornecidas pelo Google ou pela Apple) e quando você entra em contato conosco por e-mail.
+Só tratamos dados pessoais quando você entra em contato conosco por e-mail.
 
 ## Backups e transferência entre dispositivos {#backups}
 
@@ -51,8 +51,8 @@ Para mais informações sobre como a Apple processa os backups do iCloud, consul
 O nosso aplicativo pode oferecer compras opcionais dentro do app.
 Todas as transações são processadas com segurança através do **Google Play Billing** ou do **sistema de compras dentro do aplicativo da Apple**.
 Nós não temos acesso, nem coletamos ou armazenamos, quaisquer informações pessoais de pagamento, como o seu nome, número do cartão de crédito ou endereço de cobrança.
-O Google e a Apple apenas nos fornecem identificadores de transação e informações de status (por exemplo, confirmação de compra ou reembolso) para que possamos disponibilizar o conteúdo adquirido
-(fundamento jurídico: art. 6.º, n.º 1, alínea b), do RGPD – execução do contrato de compra).
+A sua compra é verificada diretamente no seu dispositivo pelo Google Play ou pela App Store. O aplicativo não nos envia nenhuma informação de compra, e nós não armazenamos nenhuma.
+Os dados de compra são tratados pelo Google e pela Apple de acordo com as suas próprias políticas de privacidade; para pedidos relacionados, entre em contato com eles.
 
 Para mais informações sobre como o Google processa os seus dados de pagamento, consulte a [Política de Privacidade do Google](https://policies.google.com/privacy).
 Para mais informações sobre como a Apple processa os seus dados de pagamento, consulte a [Política de Privacidade da Apple](https://www.apple.com/legal/privacy/).

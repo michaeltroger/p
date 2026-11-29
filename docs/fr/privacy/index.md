@@ -30,7 +30,7 @@ Si vous activez le déverrouillage de l’application, la vérification (par exe
 L’application sait uniquement si le déverrouillage a réussi et ne reçoit jamais de données biométriques.
 
 Puisque vos documents sont traités entièrement en local sur votre appareil, nous **ne recevons de votre part aucun document, contenu ni donnée d’utilisation**.
-Nous ne traitons des données personnelles que dans les cas décrits ci-dessous : lors d’achats intégrés (informations de transaction fournies par Google ou Apple) et lorsque vous nous contactez par e-mail.
+Nous ne traitons des données personnelles que lorsque vous nous contactez par e-mail.
 
 ## Sauvegardes et transfert entre appareils {#backups}
 
@@ -51,8 +51,8 @@ Pour plus d’informations sur la manière dont Apple traite les sauvegardes iCl
 Notre application peut proposer des achats intégrés optionnels.
 Toutes les transactions sont traitées de manière sécurisée via **Google Play Billing** ou le **système d’achat intégré d’Apple**.
 Nous n’avons pas accès à vos informations de paiement personnelles et nous ne les collectons ni ne les stockons, telles que votre nom, votre numéro de carte bancaire ou votre adresse de facturation.
-Google et Apple ne nous fournissent que des identifiants de transaction et des informations sur l’état de la transaction (par exemple, confirmation d’achat ou remboursement) afin de livrer le contenu acheté
-(base juridique : art. 6, par. 1, point b) du RGPD – exécution du contrat d’achat).
+Votre achat est vérifié directement sur votre appareil par Google Play ou l’App Store. L’application ne nous envoie aucune information d’achat et nous n’en stockons aucune.
+Les données d’achat sont traitées par Google et Apple conformément à leurs propres politiques de confidentialité ; pour toute demande à ce sujet, veuillez vous adresser à eux.
 
 Pour plus d’informations sur la manière dont Google traite vos données de paiement, veuillez consulter la [Politique de confidentialité de Google](https://policies.google.com/privacy).
 Pour plus d’informations sur la manière dont Apple traite vos données de paiement, veuillez consulter la [Politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).

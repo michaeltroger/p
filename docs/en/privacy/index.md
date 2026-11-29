@@ -26,7 +26,7 @@ If you turn on app unlocking, the check (e.g. Face ID, Touch ID, fingerprint or 
 The app only learns whether unlocking succeeded and never receives any biometric data.
 
 Because your documents are processed entirely locally on your device, we receive **no documents, content or usage data** from you.
-We only process personal data in the cases described below: for in-app purchases (transaction information from Google or Apple) and when you contact us by email.
+We only process personal data when you contact us by email.
 
 ## Backups and Device Transfer {#backups}
 PDFWallet never uploads your data. However, your device’s operating system may copy app data as part of its own backup features. These are controlled by you and processed by Apple or Google under your account:
@@ -45,8 +45,8 @@ For more information about how Apple processes iCloud backups, please refer to [
 Our app may offer optional in-app purchases.
 All transactions are processed securely through **Google Play Billing** or **Apple’s In‑App Purchase system**.
 We do not have access to, nor do we collect or store, any personal payment information such as your name, credit card number, or billing address.
-Google and Apple provide us only with transaction identifiers and status information (e.g., confirmation of purchase or refund) to deliver the purchased content
-(legal basis: Art. 6(1)(b) GDPR – performance of the purchase contract).
+Your purchase is verified directly on your device by Google Play or the App Store. The app does not send any purchase information to us, and we do not store any.
+Purchase data is processed by Google and Apple under their own privacy policies; please contact them for requests about it.
 
 For more information about how Google processes your payment data, please refer to [Google’s Privacy Policy](https://policies.google.com/privacy).
 For more information about how Apple processes your payment data, please refer to [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).

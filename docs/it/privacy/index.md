@@ -30,7 +30,7 @@ Se attivi lo sblocco dell’app, la verifica (ad esempio Face ID, Touch ID, impr
 L’app sa soltanto se lo sblocco è riuscito e non riceve mai dati biometrici.
 
 Poiché i tuoi documenti vengono elaborati interamente in locale sul tuo dispositivo, **non riceviamo da te documenti, contenuti né dati di utilizzo**.
-Trattiamo dati personali solo nei casi descritti di seguito: per gli acquisti in-app (informazioni sulle transazioni fornite da Google o Apple) e quando ci contatti via e-mail.
+Trattiamo dati personali solo quando ci contatti via e-mail.
 
 ## Backup e trasferimento tra dispositivi {#backups}
 
@@ -51,8 +51,8 @@ Per ulteriori informazioni su come Apple elabora i backup di iCloud, consulta l�
 La nostra app può offrire acquisti in-app opzionali.
 Tutte le transazioni vengono elaborate in modo sicuro tramite **Google Play Billing** o il **sistema di acquisto in-app di Apple**.
 Non abbiamo accesso né raccogliamo o memorizziamo alcuna informazione personale di pagamento, come il tuo nome, numero di carta di credito o indirizzo di fatturazione.
-Google e Apple ci forniscono solo identificatori di transazione e informazioni sullo stato (ad esempio, conferma dell’acquisto o rimborso) per consentirci di fornire il contenuto acquistato
-(base giuridica: art. 6, par. 1, lett. b) GDPR – esecuzione del contratto di acquisto).
+Il tuo acquisto viene verificato direttamente sul tuo dispositivo da Google Play o dall’App Store. L’app non ci invia alcuna informazione sull’acquisto e noi non ne memorizziamo nessuna.
+I dati di acquisto sono trattati da Google e Apple secondo le loro informative sulla privacy; per richieste al riguardo, rivolgiti a loro.
 
 Per ulteriori informazioni su come Google elabora i tuoi dati di pagamento, consulta l’[Informativa sulla privacy di Google](https://policies.google.com/privacy).
 Per ulteriori informazioni su come Apple elabora i tuoi dati di pagamento, consulta l’[Informativa sulla privacy di Apple](https://www.apple.com/legal/privacy/).

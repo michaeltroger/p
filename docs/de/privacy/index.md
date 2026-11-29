@@ -30,7 +30,7 @@ Wenn du das Entsperren der App aktivierst, wird die Prüfung (z. B. Face ID, Tou
 Die App erfährt nur, ob das Entsperren erfolgreich war, und erhält niemals biometrische Daten.
 
 Da die gesamte Verarbeitung deiner Dokumente lokal auf deinem Gerät erfolgt, erhalten wir **keine Dokumente, Inhalte oder Nutzungsdaten** von dir.
-Personenbezogene Daten verarbeiten wir nur in den unten beschriebenen Fällen: bei In-App-Käufen (Transaktionsinformationen von Google bzw. Apple) und wenn du uns per E-Mail kontaktierst.
+Personenbezogene Daten verarbeiten wir nur, wenn du uns per E-Mail kontaktierst.
 
 ## Backups und Geräteübertragung {#backups}
 
@@ -51,8 +51,8 @@ Weitere Informationen darüber, wie Apple iCloud-Backups verarbeitet, findest du
 Unsere App kann optionale In-App-Käufe anbieten.
 Alle Transaktionen werden sicher über **Google Play Billing** oder das **In-App-Kaufsystem von Apple** abgewickelt.
 Wir haben keinen Zugriff auf und erfassen oder speichern keine persönlichen Zahlungsinformationen wie deinen Namen, deine Kreditkartennummer oder deine Rechnungsadresse.
-Google und Apple stellen uns lediglich Transaktionskennungen und Statusinformationen (z. B. Bestätigung eines Kaufs oder einer Rückerstattung) zur Verfügung, um die gekauften Inhalte bereitzustellen
-(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Erfüllung des Kaufvertrags).
+Dein Kauf wird direkt auf deinem Gerät von Google Play bzw. dem App Store überprüft. Die App sendet keine Kaufinformationen an uns, und wir speichern keine.
+Kaufdaten werden von Google und Apple nach deren eigenen Datenschutzbestimmungen verarbeitet; wende dich bei Anfragen dazu bitte an sie.
 
 Weitere Informationen darüber, wie Google deine Zahlungsdaten verarbeitet, findest du in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
 Weitere Informationen darüber, wie Apple deine Zahlungsdaten verarbeitet, findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
