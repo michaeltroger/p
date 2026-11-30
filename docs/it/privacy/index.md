@@ -57,6 +57,9 @@ I dati di acquisto sono trattati da Google e Apple secondo le loro informative s
 Per ulteriori informazioni su come Google elabora i tuoi dati di pagamento, consulta l’[Informativa sulla privacy di Google](https://policies.google.com/privacy).
 Per ulteriori informazioni su come Apple elabora i tuoi dati di pagamento, consulta l’[Informativa sulla privacy di Apple](https://www.apple.com/legal/privacy/).
 
+## Sito web
+La presente informativa si applica all’app. Quando visiti il nostro sito web pdfwallet.app, si applica la nostra [informativa sulla privacy del sito web](https://michaeltroger.com/it/privacy/).
+
 ## Contattarci
 
 Se ci contatti via e-mail, utilizziamo il tuo indirizzo e-mail e il contenuto del tuo messaggio esclusivamente per rispondere alla tua richiesta
