@@ -817,3 +817,175 @@ barcodes:
     faq:
       - ["هل يمكنني تصفية المستندات التي تحتوي على رموز شريطية؟", "نعم. صفِّ قائمتك لعرض المستندات التي تحتوي على رموز شريطية فقط."]
       - ["هل يتم الاكتشاف عبر الإنترنت؟", "لا. يعمل اكتشاف الرموز الشريطية بالكامل على جهازك."]
+
+mac-ipad:
+  en:
+    title: "PDF tickets & QR codes on Mac and iPad"
+    description: "Use PDFWallet on your Mac and iPad: store PDF tickets and boarding passes offline and show QR codes and barcodes fullscreen – with mouse, trackpad and resizable windows."
+    h1: "Your PDF tickets on Mac and iPad"
+    intro: "Apple Wallet barely works on a Mac. PDFWallet runs on Apple Silicon Macs and on iPad, keeps your PDF tickets offline and shows their barcodes fullscreen – right from your laptop or tablet."
+    steps_title: "How to use PDFWallet on Mac and iPad"
+    steps:
+      - ["Install from the App Store", "Get PDFWallet from the App Store on your Mac with Apple silicon or on your iPad."]
+      - ["Add your PDFs", "Import tickets from Files or Finder, or share them to PDFWallet."]
+      - ["Show the code", "Click or tap a barcode to show it fullscreen for the scanner."]
+    sections:
+      - ["Made for mouse and trackpad", "On the Mac, PDFWallet works in a resizable window with scrollbars, tooltips and pointer support."]
+      - ["Great on iPad", "Use split view or Stage Manager, or keep the whole family's tickets on a shared iPad."]
+    faq:
+      - ["Does PDFWallet run on a Mac?", "Yes, on Macs with Apple silicon (M1 or later). Intel Macs are not supported."]
+      - ["Do I need to buy the app again for Mac or iPad?", "No. It's the same App Store app for iPhone, iPad and Mac."]
+      - ["Does it work offline on Mac and iPad?", "Yes. Your documents are stored on the device and open without internet."]
+  de:
+    title: "PDF-Tickets & QR-Codes auf Mac und iPad"
+    description: "Nutze PDFWallet auf Mac und iPad: PDF-Tickets und Bordkarten offline speichern und QR-Codes und Barcodes im Vollbild zeigen – mit Maus, Trackpad und skalierbaren Fenstern."
+    h1: "Deine PDF-Tickets auf Mac und iPad"
+    intro: "Apple Wallet funktioniert auf dem Mac kaum. PDFWallet läuft auf Macs mit Apple Silicon und auf dem iPad, speichert deine PDF-Tickets offline und zeigt ihre Barcodes im Vollbild – direkt vom Laptop oder Tablet."
+    steps_title: "So nutzt du PDFWallet auf Mac und iPad"
+    steps:
+      - ["Aus dem App Store laden", "Lade PDFWallet aus dem App Store auf deinen Mac mit Apple Silicon oder dein iPad."]
+      - ["PDFs hinzufügen", "Importiere Tickets aus Dateien oder dem Finder oder teile sie an PDFWallet."]
+      - ["Code zeigen", "Klicke oder tippe auf einen Barcode, um ihn für den Scanner im Vollbild zu zeigen."]
+    sections:
+      - ["Für Maus und Trackpad gemacht", "Auf dem Mac läuft PDFWallet in einem skalierbaren Fenster mit Scrollbalken, Tooltips und Zeigerunterstützung."]
+      - ["Ideal auf dem iPad", "Nutze Split View oder Stage Manager oder bewahre die Tickets der ganzen Familie auf einem gemeinsamen iPad auf."]
+    faq:
+      - ["Läuft PDFWallet auf dem Mac?", "Ja, auf Macs mit Apple Silicon (M1 oder neuer). Intel-Macs werden nicht unterstützt."]
+      - ["Muss ich die App für Mac oder iPad erneut kaufen?", "Nein. Es ist dieselbe App-Store-App für iPhone, iPad und Mac."]
+      - ["Funktioniert es auf Mac und iPad offline?", "Ja. Deine Dokumente werden auf dem Gerät gespeichert und öffnen sich ohne Internet."]
+  es:
+    title: "Billetes PDF y códigos QR en Mac y iPad"
+    description: "Usa PDFWallet en tu Mac y iPad: guarda billetes y tarjetas de embarque PDF sin conexión y muestra códigos QR y de barras a pantalla completa, con ratón, trackpad y ventanas redimensionables."
+    h1: "Tus billetes PDF en Mac y iPad"
+    intro: "Apple Wallet apenas funciona en un Mac. PDFWallet funciona en Mac con Apple silicon y en iPad, guarda tus billetes PDF sin conexión y muestra sus códigos a pantalla completa, directamente desde tu portátil o tableta."
+    steps_title: "Cómo usar PDFWallet en Mac y iPad"
+    steps:
+      - ["Instálala desde el App Store", "Descarga PDFWallet del App Store en tu Mac con Apple silicon o en tu iPad."]
+      - ["Añade tus PDF", "Importa billetes desde Archivos o el Finder, o compártelos con PDFWallet."]
+      - ["Muestra el código", "Haz clic o toca un código para mostrarlo a pantalla completa ante el escáner."]
+    sections:
+      - ["Pensada para ratón y trackpad", "En el Mac, PDFWallet funciona en una ventana redimensionable con barras de desplazamiento, descripciones emergentes y soporte de puntero."]
+      - ["Ideal en iPad", "Usa Split View o Stage Manager, o guarda los billetes de toda la familia en un iPad compartido."]
+    faq:
+      - ["¿PDFWallet funciona en Mac?", "Sí, en Mac con Apple silicon (M1 o posterior). Los Mac con Intel no son compatibles."]
+      - ["¿Tengo que volver a comprar la app para Mac o iPad?", "No. Es la misma app del App Store para iPhone, iPad y Mac."]
+      - ["¿Funciona sin conexión en Mac y iPad?", "Sí. Tus documentos se guardan en el dispositivo y se abren sin internet."]
+  fr:
+    title: "Billets PDF et QR codes sur Mac et iPad"
+    description: "Utilisez PDFWallet sur Mac et iPad : stockez billets et cartes d'embarquement PDF hors ligne et affichez QR codes et codes-barres en plein écran, avec souris, trackpad et fenêtres redimensionnables."
+    h1: "Vos billets PDF sur Mac et iPad"
+    intro: "Apple Wallet fonctionne à peine sur Mac. PDFWallet tourne sur les Mac avec puce Apple et sur iPad, garde vos billets PDF hors ligne et affiche leurs codes-barres en plein écran, directement depuis votre ordinateur ou votre tablette."
+    steps_title: "Comment utiliser PDFWallet sur Mac et iPad"
+    steps:
+      - ["Installez-la depuis l'App Store", "Téléchargez PDFWallet sur l'App Store sur votre Mac avec puce Apple ou votre iPad."]
+      - ["Ajoutez vos PDF", "Importez vos billets depuis Fichiers ou le Finder, ou partagez-les avec PDFWallet."]
+      - ["Affichez le code", "Cliquez ou touchez un code-barres pour l'afficher en plein écran devant le scanner."]
+    sections:
+      - ["Conçue pour la souris et le trackpad", "Sur Mac, PDFWallet fonctionne dans une fenêtre redimensionnable avec barres de défilement, infobulles et prise en charge du pointeur."]
+      - ["Idéale sur iPad", "Utilisez Split View ou Stage Manager, ou gardez les billets de toute la famille sur un iPad partagé."]
+    faq:
+      - ["PDFWallet fonctionne-t-elle sur Mac ?", "Oui, sur les Mac avec puce Apple (M1 ou plus récent). Les Mac Intel ne sont pas pris en charge."]
+      - ["Dois-je racheter l'app pour Mac ou iPad ?", "Non. C'est la même app de l'App Store pour iPhone, iPad et Mac."]
+      - ["Fonctionne-t-elle hors ligne sur Mac et iPad ?", "Oui. Vos documents sont stockés sur l'appareil et s'ouvrent sans internet."]
+  it:
+    title: "Biglietti PDF e codici QR su Mac e iPad"
+    description: "Usa PDFWallet su Mac e iPad: salva biglietti e carte d'imbarco PDF offline e mostra codici QR e a barre a schermo intero, con mouse, trackpad e finestre ridimensionabili."
+    h1: "I tuoi biglietti PDF su Mac e iPad"
+    intro: "Apple Wallet funziona a malapena su Mac. PDFWallet funziona sui Mac con Apple silicon e su iPad, conserva i tuoi biglietti PDF offline e mostra i codici a schermo intero, direttamente dal portatile o dal tablet."
+    steps_title: "Come usare PDFWallet su Mac e iPad"
+    steps:
+      - ["Installala dall'App Store", "Scarica PDFWallet dall'App Store sul tuo Mac con Apple silicon o sul tuo iPad."]
+      - ["Aggiungi i PDF", "Importa i biglietti da File o dal Finder, oppure condividili con PDFWallet."]
+      - ["Mostra il codice", "Fai clic o tocca un codice per mostrarlo a schermo intero allo scanner."]
+    sections:
+      - ["Pensata per mouse e trackpad", "Su Mac, PDFWallet funziona in una finestra ridimensionabile con barre di scorrimento, suggerimenti e supporto del puntatore."]
+      - ["Perfetta su iPad", "Usa Split View o Stage Manager, oppure tieni i biglietti di tutta la famiglia su un iPad condiviso."]
+    faq:
+      - ["PDFWallet funziona su Mac?", "Sì, sui Mac con Apple silicon (M1 o successivi). I Mac Intel non sono supportati."]
+      - ["Devo ricomprare l'app per Mac o iPad?", "No. È la stessa app dell'App Store per iPhone, iPad e Mac."]
+      - ["Funziona offline su Mac e iPad?", "Sì. I documenti sono salvati sul dispositivo e si aprono senza internet."]
+  pt:
+    title: "Bilhetes PDF e QR codes no Mac e iPad"
+    description: "Use o PDFWallet no Mac e no iPad: guarde bilhetes e cartões de embarque em PDF offline e mostre QR codes e códigos de barras em tela cheia, com mouse, trackpad e janelas redimensionáveis."
+    h1: "Seus bilhetes PDF no Mac e iPad"
+    intro: "O Apple Wallet mal funciona no Mac. O PDFWallet roda em Macs com Apple silicon e no iPad, guarda seus bilhetes PDF offline e mostra os códigos em tela cheia, direto do notebook ou tablet."
+    steps_title: "Como usar o PDFWallet no Mac e iPad"
+    steps:
+      - ["Instale pela App Store", "Baixe o PDFWallet na App Store no seu Mac com Apple silicon ou no seu iPad."]
+      - ["Adicione seus PDFs", "Importe bilhetes do app Arquivos ou do Finder, ou compartilhe com o PDFWallet."]
+      - ["Mostre o código", "Clique ou toque num código para mostrá-lo em tela cheia ao leitor."]
+    sections:
+      - ["Feito para mouse e trackpad", "No Mac, o PDFWallet funciona numa janela redimensionável com barras de rolagem, dicas e suporte a ponteiro."]
+      - ["Ótimo no iPad", "Use Split View ou Stage Manager, ou guarde os bilhetes de toda a família num iPad compartilhado."]
+    faq:
+      - ["O PDFWallet roda no Mac?", "Sim, em Macs com Apple silicon (M1 ou mais recente). Macs Intel não são suportados."]
+      - ["Preciso comprar o app de novo para Mac ou iPad?", "Não. É o mesmo app da App Store para iPhone, iPad e Mac."]
+      - ["Funciona offline no Mac e iPad?", "Sim. Seus documentos ficam no dispositivo e abrem sem internet."]
+  ja:
+    title: "MacとiPadでPDFチケットとQRコード"
+    description: "Mac と iPad で PDFWallet を使えば、PDF チケットや搭乗券をオフラインで保存し、QR コードやバーコードを全画面表示できます。マウス、トラックパッド、サイズ変更できるウインドウに対応。"
+    h1: "PDFチケットをMacとiPadでも"
+    intro: "Apple ウォレットは Mac ではほとんど使えません。PDFWallet は Apple シリコン搭載 Mac と iPad で動作し、PDF チケットをオフラインで保存して、バーコードをノートパソコンやタブレットから全画面表示します。"
+    steps_title: "MacとiPadでPDFWalletを使う方法"
+    steps:
+      - ["App Storeからインストール", "Apple シリコン搭載 Mac または iPad で App Store から PDFWallet を入手します。"]
+      - ["PDFを追加", "「ファイル」や Finder からチケットを読み込むか、PDFWallet に共有します。"]
+      - ["コードを表示", "バーコードをクリックまたはタップすると、スキャナー用に全画面表示します。"]
+    sections:
+      - ["マウスとトラックパッドに対応", "Mac では、スクロールバー、ツールチップ、ポインタに対応したサイズ変更可能なウインドウで動作します。"]
+      - ["iPadでも快適", "Split View やステージマネージャを使ったり、家族全員のチケットを共有 iPad にまとめたりできます。"]
+    faq:
+      - ["PDFWalletはMacで動きますか?", "はい、Apple シリコン(M1 以降)搭載の Mac で動作します。Intel Mac には対応していません。"]
+      - ["MacやiPad用にアプリを買い直す必要はありますか?", "いいえ。iPhone、iPad、Mac で同じ App Store アプリです。"]
+      - ["MacとiPadでもオフラインで使えますか?", "はい。書類はデバイスに保存され、インターネットなしで開けます。"]
+  ko:
+    title: "Mac과 iPad에서 PDF 티켓과 QR 코드"
+    description: "Mac과 iPad에서 PDFWallet으로 PDF 티켓과 탑승권을 오프라인으로 저장하고 QR 코드와 바코드를 전체 화면으로 보여 주세요. 마우스, 트랙패드, 크기 조절 가능한 창을 지원합니다."
+    h1: "Mac과 iPad에서도 PDF 티켓을"
+    intro: "Apple 지갑은 Mac에서 거의 쓸 수 없습니다. PDFWallet은 Apple 실리콘 Mac과 iPad에서 실행되며, PDF 티켓을 오프라인으로 보관하고 바코드를 노트북이나 태블릿에서 바로 전체 화면으로 보여 줍니다."
+    steps_title: "Mac과 iPad에서 PDFWallet 사용 방법"
+    steps:
+      - ["App Store에서 설치", "Apple 실리콘 Mac이나 iPad의 App Store에서 PDFWallet을 받으세요."]
+      - ["PDF 추가", "파일 앱이나 Finder에서 티켓을 가져오거나 PDFWallet으로 공유하세요."]
+      - ["코드 보여 주기", "바코드를 클릭하거나 탭하면 스캐너용으로 전체 화면에 표시됩니다."]
+    sections:
+      - ["마우스와 트랙패드에 최적화", "Mac에서는 스크롤 막대, 툴팁, 포인터를 지원하는 크기 조절 가능한 창에서 실행됩니다."]
+      - ["iPad에서도 편리하게", "Split View나 스테이지 매니저를 쓰거나, 가족 모두의 티켓을 공용 iPad에 보관하세요."]
+    faq:
+      - ["PDFWallet은 Mac에서 실행되나요?", "네, Apple 실리콘(M1 이상) Mac에서 실행됩니다. Intel Mac은 지원하지 않습니다."]
+      - ["Mac이나 iPad용으로 앱을 다시 구매해야 하나요?", "아니요. iPhone, iPad, Mac 모두 같은 App Store 앱입니다."]
+      - ["Mac과 iPad에서도 오프라인으로 작동하나요?", "네. 문서는 기기에 저장되며 인터넷 없이 열립니다."]
+  ru:
+    title: "PDF-билеты и QR-коды на Mac и iPad"
+    description: "Используйте PDFWallet на Mac и iPad: храните PDF-билеты и посадочные талоны офлайн и показывайте QR-коды и штрихкоды на весь экран – с мышью, трекпадом и изменяемыми окнами."
+    h1: "Ваши PDF-билеты на Mac и iPad"
+    intro: "Apple Wallet почти не работает на Mac. PDFWallet работает на Mac с Apple silicon и на iPad, хранит PDF-билеты офлайн и показывает их штрихкоды на весь экран – прямо с ноутбука или планшета."
+    steps_title: "Как пользоваться PDFWallet на Mac и iPad"
+    steps:
+      - ["Установите из App Store", "Скачайте PDFWallet из App Store на Mac с Apple silicon или на iPad."]
+      - ["Добавьте PDF", "Импортируйте билеты из «Файлов» или Finder либо поделитесь ими с PDFWallet."]
+      - ["Покажите код", "Нажмите на штрихкод, чтобы показать его сканеру на весь экран."]
+    sections:
+      - ["Для мыши и трекпада", "На Mac PDFWallet работает в окне с изменяемым размером, полосами прокрутки, подсказками и поддержкой указателя."]
+      - ["Удобно на iPad", "Используйте Split View или Stage Manager либо храните билеты всей семьи на общем iPad."]
+    faq:
+      - ["Работает ли PDFWallet на Mac?", "Да, на Mac с Apple silicon (M1 или новее). Mac на Intel не поддерживаются."]
+      - ["Нужно ли снова покупать приложение для Mac или iPad?", "Нет. Это одно и то же приложение из App Store для iPhone, iPad и Mac."]
+      - ["Работает ли оно офлайн на Mac и iPad?", "Да. Документы хранятся на устройстве и открываются без интернета."]
+  ar:
+    title: "تذاكر PDF ورموز QR على Mac وiPad"
+    description: "استخدم PDFWallet على Mac وiPad: احفظ تذاكر PDF وبطاقات الصعود دون اتصال واعرض رموز QR والباركود بملء الشاشة – مع دعم الفأرة ولوحة التتبع والنوافذ القابلة لتغيير الحجم."
+    h1: "تذاكر PDF الخاصة بك على Mac وiPad"
+    intro: "بالكاد يعمل Apple Wallet على Mac. يعمل PDFWallet على أجهزة Mac بشريحة Apple وعلى iPad، ويحفظ تذاكر PDF دون اتصال ويعرض رموزها بملء الشاشة مباشرة من حاسوبك المحمول أو جهازك اللوحي."
+    steps_title: "كيف تستخدم PDFWallet على Mac وiPad"
+    steps:
+      - ["ثبّته من App Store", "نزّل PDFWallet من App Store على جهاز Mac بشريحة Apple أو على iPad."]
+      - ["أضف ملفات PDF", "استورد التذاكر من تطبيق الملفات أو Finder، أو شاركها مع PDFWallet."]
+      - ["اعرض الرمز", "انقر أو اضغط على الرمز لعرضه بملء الشاشة أمام الماسح."]
+    sections:
+      - ["مصمم للفأرة ولوحة التتبع", "على Mac، يعمل PDFWallet في نافذة قابلة لتغيير الحجم مع أشرطة تمرير وتلميحات ودعم المؤشر."]
+      - ["رائع على iPad", "استخدم Split View أو Stage Manager، أو احفظ تذاكر العائلة كلها على iPad مشترك."]
+    faq:
+      - ["هل يعمل PDFWallet على Mac؟", "نعم، على أجهزة Mac بشريحة Apple (M1 أو أحدث). أجهزة Mac بمعالج Intel غير مدعومة."]
+      - ["هل يجب شراء التطبيق مرة أخرى لـ Mac أو iPad؟", "لا. إنه التطبيق نفسه من App Store لـ iPhone وiPad وMac."]
+      - ["هل يعمل دون اتصال على Mac وiPad؟", "نعم. تُحفظ مستنداتك على الجهاز وتفتح دون إنترنت."]
